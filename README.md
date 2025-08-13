@@ -14,11 +14,6 @@ Passionate Full Stack Developer with expertise in creating innovative digital so
 
 ## 🔭 Experience
 
-- **Founder & CEO at Byte Sphere Digital** (2025-Present)
-  - Founded a cutting-edge digital solutions company
-  - Leading a team of talented professionals
-  - Delivering innovative technology solutions for businesses
-
 - **A4 Analyst at Capgemini** (2025-Present)
   - Developed enterprise-level software solutions
   - Collaborated with cross-functional teams
